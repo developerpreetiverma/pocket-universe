@@ -25,7 +25,7 @@ calm.addEventListener('change', () => { scene.calm = calm.matches })
 
 const rows = scene.portraits().map((picture, i) => {
   const row = document.createElement('li'), image = new Image()
-  row.className = 'hidden'
+  row.className = i < state.found ? '' : 'hidden'
   image.src = picture
   image.alt = ''
   row.append(image, Object.assign(document.createElement('span'), { textContent: LEVELS[i].short }), Object.assign(document.createElement('b'), { textContent: value(i + 1) }))
