@@ -1,0 +1,20 @@
+{
+  "name": "pocket-universe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5320 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.0.0",
+    "@fontsource/gloock": "^5.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}
